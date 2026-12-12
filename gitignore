@@ -1,0 +1,20 @@
+# Secrets - NEVER commit these
+.env
+
+# Local database files (we use cloud Postgres, but just in case)
+database.db
+*.db
+*.sqlite3
+
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.venv/
+
+# OS / editor junk
+.DS_Store
+.vscode/
+.idea/
